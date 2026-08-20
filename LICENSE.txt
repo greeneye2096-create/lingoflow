@@ -1,0 +1,126 @@
+PROPRIETARY SOFTWARE LICENSE
+LingoFlow — Universal Translator (Chrome Extension & Website Widget)
+
+Copyright © 2026 Mehdi Eghtedari. All rights reserved.
+Contact: greeneye2096@gmail.com
+
+================================================================================
+ENGLISH
+================================================================================
+
+1. OWNERSHIP
+   This software, including all source code, documentation, icons, design
+   assets, and accompanying materials (the "Software"), is the exclusive
+   property of Mehdi Eghtedari (the "Owner"). The Software is licensed, not
+   sold. No transfer of ownership is granted by this license or by any
+   distribution of the Software.
+
+2. RESERVED RIGHTS
+   All rights not expressly granted in writing by the Owner are reserved.
+   Without the Owner's prior written permission, no person or entity may:
+     a) copy, reproduce, or republish the Software or any part of it;
+     b) modify, adapt, translate, or create derivative works from it;
+     c) distribute, sublicense, rent, lease, lend, or sell it;
+     d) reverse engineer, decompile, or disassemble it, except to the extent
+        such restriction is prohibited by applicable law;
+     e) remove, obscure, or alter any copyright, trademark, or other
+        proprietary notice contained in the Software.
+
+3. END-USER PERMISSION
+   Persons who obtain the Software through an official distribution channel
+   authorised by the Owner (for example, the Chrome Web Store) are granted a
+   personal, non-exclusive, non-transferable, revocable licence to install and
+   use the Software for their own lawful purposes, subject to Section 2.
+
+4. THIRD-PARTY SERVICES
+   The Software can send text and, when the user explicitly enables it, audio
+   to third-party translation and speech services selected by the user. Those
+   services are operated by independent providers under their own terms and
+   pricing. The Owner is not affiliated with, endorsed by, or responsible for
+   any such provider, and is not liable for their availability, accuracy,
+   costs, or handling of data. Users are responsible for complying with the
+   terms of any service they choose to enable.
+
+5. TRADEMARKS
+   "LingoFlow" and the LingoFlow logo are used as product identifiers by the
+   Owner. Google, YouTube, DeepL, OpenAI, Anthropic, Claude, LibreTranslate,
+   MyMemory, Chrome, Cloudflare and all other marks referenced in the Software
+   or its documentation are the property of their respective owners. Their use
+   is nominative only and implies no affiliation or endorsement.
+
+6. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, ACCURACY OF TRANSLATION, AND
+   NON-INFRINGEMENT.
+
+7. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE OWNER SHALL NOT BE
+   LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY — WHETHER IN CONTRACT,
+   TORT, OR OTHERWISE — ARISING FROM, OUT OF, OR IN CONNECTION WITH THE
+   SOFTWARE OR ITS USE. Nothing in this license excludes liability that cannot
+   be excluded under mandatory law, including liability for intent or gross
+   negligence, or under applicable product liability legislation.
+
+8. GOVERNING LAW
+   This license is governed by the laws of the Federal Republic of Germany,
+   excluding its conflict-of-law rules and the UN Convention on Contracts for
+   the International Sale of Goods (CISG). Mandatory consumer protection rules
+   of the user's country of residence remain unaffected.
+
+9. COMMERCIAL LICENSING
+   Commercial redistribution, white-labelling, OEM bundling, and source-code
+   licences are available on request from the Owner at the contact address
+   above.
+
+================================================================================
+فارسی
+================================================================================
+
+۱) مالکیت
+   این نرم‌افزار، شامل تمام کد منبع، مستندات، آیکون‌ها، دارایی‌های طراحی و
+   مواد همراه («نرم‌افزار»)، ملک انحصاری مهدی اقتداری («مالک») است. نرم‌افزار
+   لایسنس داده می‌شود، نه فروخته. هیچ انتقال مالکیتی از طریق این لایسنس یا
+   توزیع نرم‌افزار اعطا نمی‌شود.
+
+۲) حقوق محفوظ
+   کلیهٔ حقوقی که صراحتاً و کتباً توسط مالک اعطا نشده باشد محفوظ است. بدون
+   اجازهٔ کتبی قبلی مالک، هیچ شخص یا نهادی مجاز نیست نرم‌افزار یا بخشی از آن
+   را کپی، بازنشر، تغییر، ترجمه، مشتق‌سازی، توزیع، اجاره، فروش یا
+   مهندسی‌معکوس کند، یا اعلان‌های کپی‌رایت و علائم تجاری آن را حذف کند.
+
+۳) اجازهٔ کاربر نهایی
+   کسانی که نرم‌افزار را از کانال توزیع رسمی مورد تأیید مالک (مانند Chrome Web
+   Store) دریافت می‌کنند، اجازهٔ شخصی، غیرانحصاری، غیرقابل‌انتقال و قابل‌فسخ
+   برای نصب و استفادهٔ قانونی دارند، مشروط به بند ۲.
+
+۴) سرویس‌های شخص ثالث
+   نرم‌افزار می‌تواند متن و — تنها در صورت فعال‌سازی صریح کاربر — صدا را به
+   سرویس‌های ترجمه و تشخیص گفتار منتخب کاربر ارسال کند. این سرویس‌ها توسط
+   ارائه‌دهندگان مستقل و بر اساس شرایط و قیمت‌گذاری خودشان اداره می‌شوند. مالک
+   هیچ وابستگی به آن‌ها ندارد و مسئول در دسترس بودن، دقت، هزینه یا نحوهٔ
+   پردازش داده توسط آن‌ها نیست.
+
+۵) علائم تجاری
+   «LingoFlow» و نشان آن، شناسه‌های محصول مالک هستند. Google، YouTube، DeepL،
+   OpenAI، Anthropic، Claude، LibreTranslate، MyMemory، Chrome و Cloudflare
+   متعلق به صاحبان خودشان‌اند و ذکر آن‌ها صرفاً توصیفی است و به‌معنای وابستگی
+   یا تأیید نیست.
+
+۶) عدم ضمانت
+   نرم‌افزار «همان‌گونه که هست» ارائه می‌شود، بدون هیچ ضمانت صریح یا ضمنی،
+   از جمله ضمانت قابلیت فروش، تناسب با هدف خاص، و دقت ترجمه.
+
+۷) محدودیت مسئولیت
+   تا حداکثری که قانون اجازه می‌دهد، مالک مسئول هیچ خسارت یا ادعایی ناشی از
+   استفاده از نرم‌افزار نیست. مسئولیت‌هایی که بر اساس قوانین آمره قابل سلب
+   نیستند (از جمله عمد و تقصیر سنگین) از این بند مستثنا هستند.
+
+۸) قانون حاکم
+   قانون حاکم، قوانین جمهوری فدرال آلمان است، با کنارگذاشتن قواعد تعارض قوانین
+   و کنوانسیون بیع بین‌المللی کالا (CISG). قواعد آمرهٔ حمایت از مصرف‌کننده در
+   کشور محل اقامت کاربر بی‌تأثیر باقی می‌ماند.
+
+۹) لایسنس تجاری
+   بازتوزیع تجاری، برچسب‌سفید (White-label)، عرضهٔ OEM و لایسنس کد منبع، از
+   طریق تماس با مالک در نشانی بالا امکان‌پذیر است.

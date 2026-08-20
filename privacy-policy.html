@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en" id="root">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — LingoFlow</title>
+<meta name="description" content="LingoFlow privacy policy: no server, no analytics, no data collection.">
+<style>
+:root{--bg:#0b1220;--card:#111a2e;--line:#1f2b45;--txt:#e6edf7;--mut:#93a3bd;--acc:#38bdf8;--acc2:#6366f1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);line-height:1.85;
+ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Vazirmatn,Tahoma,Roboto,sans-serif;font-size:15px}
+.top{position:sticky;top:0;z-index:9;background:rgba(11,18,32,.92);backdrop-filter:blur(8px);
+ border-bottom:1px solid var(--line);padding:12px 20px;display:flex;align-items:center;gap:12px}
+.logo{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--acc2),var(--acc));
+ display:grid;place-items:center;font-weight:900;color:#fff}
+.top b{font-size:15px;margin-inline-end:auto}
+.sw{display:flex;gap:6px}
+.sw button{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:8px;
+ padding:5px 13px;font:inherit;font-size:13px;cursor:pointer}
+.sw button[aria-pressed=true]{background:var(--card);color:var(--txt);border-color:var(--acc)}
+main{max-width:860px;margin:0 auto;padding:30px 22px 90px}
+section{display:none}section.on{display:block}
+h1{font-size:26px;margin:8px 0 6px}h2{font-size:18px;color:var(--acc);margin:34px 0 10px}
+hr{border:none;border-top:1px solid var(--line);margin:26px 0}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 11px;text-align:start;vertical-align:top}
+th{background:var(--card);color:var(--acc);font-weight:700}
+code{background:var(--card);border:1px solid var(--line);border-radius:5px;padding:1px 6px;font-size:13px}
+blockquote{border-inline-start:3px solid var(--acc2);margin:14px 0;padding:2px 14px;color:var(--mut);background:var(--card);border-radius:0 10px 10px 0}
+a{color:var(--acc)}
+#fa{direction:rtl;text-align:right}
+#fa table,#fa th,#fa td{text-align:right}
+footer{border-top:1px solid var(--line);color:var(--mut);font-size:13px;padding:18px 22px;text-align:center}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="logo">L</div><b>LingoFlow</b>
+  <div class="sw">
+    <button id="b-en" aria-pressed="true" onclick="setLang('en')">English</button>
+    <button id="b-fa" aria-pressed="false" onclick="setLang('fa')">فارسی</button>
+  </div>
+</div>
+<main>
+  <section id="en" class="on"><h1>Privacy Policy — LingoFlow</h1>
+<p><strong>Product:</strong> LingoFlow — Universal Translator (Chrome extension and website widget)
+<strong>Publisher:</strong> Mehdi Eghtedari — greeneye2096@gmail.com
+<strong>Version:</strong> 1.1.0 · <strong>Effective date:</strong> 31 July 2026 · <strong>Last updated:</strong> 1 August 2026</p>
+<hr />
+<h2>1. Summary in one paragraph</h2>
+<p>LingoFlow has <strong>no backend server, no user accounts, no analytics and no advertising</strong>. The
+publisher receives <strong>no data whatsoever</strong> from your use of the extension. Everything the
+extension stores stays inside your own browser. The only data that ever leaves your device is
+the text — or, if you explicitly switch it on, the audio — that you ask to be translated, and
+it goes <strong>directly from your browser to the translation service you selected</strong>, never through
+any server operated by the publisher.</p>
+<hr />
+<h2>2. What is stored on your device</h2>
+<p>All of the following is written to <code>chrome.storage.local</code>, which lives only in your browser
+profile on your computer:</p>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Purpose</th>
+<th>Retention</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Preferences (target/source language, engine choice, font sizes, feature toggles)</td>
+<td>Remember your setup</td>
+<td>Until you change them or uninstall</td>
+</tr>
+<tr>
+<td>API keys you type in (DeepL, OpenAI, Anthropic, LibreTranslate)</td>
+<td>Authenticate your own requests to those services</td>
+<td>Until you delete them or uninstall</td>
+</tr>
+<tr>
+<td>Translation cache (up to 4,000 source→translation pairs)</td>
+<td>Avoid re-translating the same sentence, reduce cost and latency</td>
+<td>Until you press <strong>Clear translation cache</strong> in Options, or uninstall</td>
+</tr>
+<tr>
+<td>A boolean flag indicating whether tab-audio capture is active</td>
+<td>Restore the correct button state</td>
+<td>Session</td>
+</tr>
+</tbody>
+</table>
+<p>The publisher cannot read any of this. Uninstalling the extension deletes all of it.</p>
+<hr />
+<h2>3. What leaves your device, and when</h2>
+<h3>3.1 Text translation</h3>
+<p>When you translate a selection, a page, or a YouTube caption, the corresponding <strong>text</strong> is sent
+directly from your browser to the engine you selected in Options:</p>
+<table>
+<thead>
+<tr>
+<th>Engine</th>
+<th>Endpoint</th>
+<th>Credentials</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Google (free, default)</td>
+<td><code>translate.googleapis.com</code> (the public endpoint used by Google's web translate widget)</td>
+<td>none</td>
+</tr>
+<tr>
+<td>MyMemory</td>
+<td><code>api.mymemory.translated.net</code></td>
+<td>none</td>
+</tr>
+<tr>
+<td>DeepL</td>
+<td><code>api-free.deepl.com</code> / <code>api.deepl.com</code></td>
+<td>your key</td>
+</tr>
+<tr>
+<td>LibreTranslate</td>
+<td>the server address you configure (may be your own)</td>
+<td>optional key</td>
+</tr>
+<tr>
+<td>OpenAI</td>
+<td><code>api.openai.com</code></td>
+<td>your key</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td><code>api.anthropic.com</code></td>
+<td>your key</td>
+</tr>
+</tbody>
+</table>
+<p>Nothing is sent until you trigger a translation. The extension never scans, uploads or indexes
+pages in the background.</p>
+<h3>3.2 Speech features (off by default)</h3>
+<ul>
+<li><strong>YouTube bilingual subtitles</strong> read the caption text that YouTube already renders in the page.
+  No audio is captured. Only that text is sent to your chosen translation engine.</li>
+<li><strong>Tab-audio translation (beta)</strong> starts only after you click the button. Audio from the active
+  tab is recorded in short segments (~6 seconds) and sent to <code>api.openai.com</code> for transcription
+  using <strong>your</strong> OpenAI key. Segments are held in memory only and discarded immediately after the
+  request; nothing is written to disk.</li>
+<li><strong>Microphone live translation</strong> starts only after you press <em>Start</em> and grant microphone
+  permission. With the <em>Whisper</em> engine, audio goes to <code>api.openai.com</code> with your key. With the
+  free <em>browser</em> engine, Chrome's built-in Web Speech API is used — please note that <strong>Chrome
+  transmits that audio to Google's speech-recognition service</strong>; this is behaviour of the browser
+  itself, not of LingoFlow.</li>
+<li><strong>Read aloud (TTS)</strong> uses <code>chrome.tts</code>, i.e. the speech voices installed in your browser or
+  operating system.</li>
+</ul>
+<h3>3.3 Images and screen areas (OCR)</h3>
+<ul>
+<li><strong>Right-click → translate text in this image</strong>: the extension downloads that image and reads
+  the text in it. In <strong>offline</strong> mode the image never leaves your computer. In <strong>cloud</strong> mode the
+  image is sent to <code>api.openai.com</code> using <strong>your</strong> OpenAI key.</li>
+<li><strong>Select a screen area (Alt+Shift+O)</strong>: a screenshot of the <em>visible viewport of the tab you are
+  looking at</em> is taken <strong>only at the moment you release the mouse</strong>, then immediately cropped to
+  the rectangle you drew. Only that crop is used; the full screenshot is discarded. In cloud mode
+  the crop is sent to <code>api.openai.com</code>; in offline mode it is processed on your device by
+  Tesseract.</li>
+<li>Neither the screenshot, the crop, nor the image is written to disk or kept after the request.
+  Only the recognised <em>text</em> and its translation may enter the local translation cache.</li>
+<li>The extension never captures the screen on its own initiative — a screenshot happens only in
+  direct response to your click, menu selection or keyboard shortcut.</li>
+</ul>
+<h3>3.4 What is never collected</h3>
+<p>No browsing history, no page URLs, no form contents, no keystrokes, no cookies, no device
+fingerprints, no location, no identifiers, no crash or usage telemetry. Nothing is sold, rented
+or shared with third parties for advertising, and no data is used to train any model by the
+publisher.</p>
+<hr />
+<h2>4. Permissions and why each one is needed</h2>
+<table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Why it is required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>storage</code></td>
+<td>Save your preferences, your API keys and the translation cache locally</td>
+</tr>
+<tr>
+<td><code>contextMenus</code></td>
+<td>Add the right-click "Translate selection / page" entries</td>
+</tr>
+<tr>
+<td><code>activeTab</code>, <code>scripting</code></td>
+<td>Inject the translation script into the tab you are actively using</td>
+</tr>
+<tr>
+<td><code>host_permissions</code> (<code>&lt;all_urls&gt;</code>)</td>
+<td>Read and replace text on the page <strong>you ask</strong> to translate, download an image you right-clicked, capture the visible tab when you draw a selection box (Chrome requires this permission for screen capture), and call the translation endpoint you selected. It is not used to observe browsing.</td>
+</tr>
+<tr>
+<td><code>tts</code></td>
+<td>Read a translation aloud when you click the speaker icon</td>
+</tr>
+<tr>
+<td><code>sidePanel</code></td>
+<td>Show the live speech-translation panel</td>
+</tr>
+<tr>
+<td><code>tabCapture</code>, <code>offscreen</code></td>
+<td>Capture tab audio for speech-to-text — only after an explicit click, and only while active</td>
+</tr>
+</tbody>
+</table>
+<p>The extension requests no permission that is not used by a feature described in this policy.</p>
+<hr />
+<h2>5. Chrome Web Store Limited Use compliance</h2>
+<p>LingoFlow's use of information obtained through the extension adheres to the Chrome Web Store
+User Data Policy, including the <strong>Limited Use</strong> requirements. Specifically: data is used only to
+provide the translation features the user invokes; it is not transferred to the publisher or to
+any party other than the translation provider the user selected; it is not used for advertising,
+credit assessment, or any purpose unrelated to the described functionality; and no human reads
+the data, because it never reaches the publisher.</p>
+<hr />
+<h2>6. Legal basis and your rights (GDPR / EU &amp; UK)</h2>
+<p>Because no personal data reaches the publisher, the publisher is <strong>not a controller or processor</strong>
+of your content. When you enter your own API key and translate text, you act as the controller of
+that processing, and the translation provider you chose is your processor under <strong>their</strong> terms.</p>
+<p>For the data held locally on your device, you can at any time:</p>
+<ul>
+<li><strong>Access / export it</strong> — Chrome DevTools → Application → Storage, or the Options page</li>
+<li><strong>Rectify it</strong> — change any setting in the Options page</li>
+<li><strong>Erase it</strong> — <em>Clear translation cache</em>, <em>Reset all settings</em>, or uninstall the extension</li>
+<li><strong>Restrict processing</strong> — set the selection mode to <em>off</em>, disable YouTube subtitles, or simply
+  do not trigger a translation</li>
+</ul>
+<p>Since the publisher holds no data about you, requests for access or deletion addressed to the
+publisher will be answered with confirmation that no such data exists.</p>
+<p><strong>International transfers:</strong> the translation and speech providers you may select operate servers
+outside the EEA (for example in the United States). Choosing an engine means accepting that
+provider's own transfer safeguards. If this matters to you, use a self-hosted <strong>LibreTranslate</strong>
+server, which keeps all text within infrastructure you control.</p>
+<hr />
+<h2>7. Children</h2>
+<p>LingoFlow is a general-purpose utility and is not directed at children under 16. The publisher
+knowingly collects no data from anyone, including children.</p>
+<hr />
+<h2>8. Security</h2>
+<p>There is no server to breach. API keys stay in your browser profile and are transmitted only over
+HTTPS, and only to the provider that issued them. Network calls are made from the extension's
+service worker, so keys are never exposed to the web page you are viewing. You should still treat
+your keys as secrets and revoke them if your device is compromised.</p>
+<hr />
+<h2>9. Third-party services</h2>
+<p>Third-party providers process the text or audio you send them under their own privacy policies:
+Google, MyMemory (Translated s.r.l.), DeepL SE, OpenAI, Anthropic, and — if you configure one —
+the LibreTranslate instance you point to. Please review the policy of whichever provider you
+enable. The publisher has no affiliation with, and no control over, any of them.</p>
+<hr />
+<h2>10. Changes to this policy</h2>
+<p>Material changes will be published together with a new version of the extension and reflected in
+the "Last updated" date above. Continued use after an update constitutes acceptance of the revised
+policy.</p>
+<hr />
+<h2>11. Contact</h2>
+<p>Mehdi Eghtedari — greeneye2096@gmail.com</p>
+<p><em>A Persian translation of this policy is available in <code>PRIVACY-fa.md</code>. In case of any
+discrepancy, this English version prevails.</em></p></section>
+  <section id="fa"><h1>سیاست حریم خصوصی — LingoFlow</h1>
+<p><strong>محصول:</strong> LingoFlow — مترجم همه‌جانبهٔ وب (افزونهٔ کروم و ویجت وب‌سایت)
+<strong>ناشر:</strong> مهدی اقتداری — greeneye2096@gmail.com
+<strong>نسخه:</strong> ۱.۱.۰ · <strong>تاریخ اجرا:</strong> ۹ مرداد ۱۴۰۵ · <strong>آخرین به‌روزرسانی:</strong> ۱۰ مرداد ۱۴۰۵ (۱ اوت ۲۰۲۶)</p>
+<blockquote>
+<p>این ترجمهٔ فارسی برای راحتی شماست. در صورت اختلاف، نسخهٔ انگلیسی (<code>PRIVACY.md</code>) معتبر است.</p>
+</blockquote>
+<hr />
+<h2>۱) خلاصه در یک بند</h2>
+<p>LingoFlow <strong>هیچ سرور، حساب کاربری، ابزار تحلیل و تبلیغاتی ندارد.</strong> ناشر <strong>هیچ داده‌ای</strong> از
+استفادهٔ شما دریافت نمی‌کند. هر چیزی که افزونه ذخیره می‌کند داخل مرورگر خودتان می‌ماند. تنها
+داده‌ای که دستگاه شما را ترک می‌کند، متنی است (یا در صورت فعال‌سازی صریح، صدایی) که خودتان
+درخواست ترجمه‌اش را داده‌اید، و آن هم <strong>مستقیماً از مرورگر شما به سرویس ترجمه‌ای که انتخاب
+کرده‌اید</strong> می‌رود، نه از طریق هیچ سرور متعلق به ناشر.</p>
+<hr />
+<h2>۲) آنچه روی دستگاه شما ذخیره می‌شود</h2>
+<p>همهٔ موارد زیر در <code>chrome.storage.local</code> نوشته می‌شود که فقط داخل پروفایل مرورگر شما وجود دارد:</p>
+<table>
+<thead>
+<tr>
+<th>داده</th>
+<th>هدف</th>
+<th>مدت نگهداری</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>تنظیمات (زبان مبدأ و مقصد، موتور، اندازهٔ فونت، کلیدهای فعال/غیرفعال)</td>
+<td>یادآوری پیکربندی شما</td>
+<td>تا زمان تغییر یا حذف افزونه</td>
+</tr>
+<tr>
+<td>کلیدهای API که خودتان وارد می‌کنید</td>
+<td>احراز هویت درخواست‌های خودِ شما به همان سرویس</td>
+<td>تا زمان حذف توسط شما</td>
+</tr>
+<tr>
+<td>حافظهٔ نهان ترجمه (حداکثر ۴٬۰۰۰ جفت متن)</td>
+<td>جلوگیری از ترجمهٔ تکراری، کاهش هزینه و تأخیر</td>
+<td>تا فشردن «پاک‌کردن حافظهٔ نهان» یا حذف افزونه</td>
+</tr>
+<tr>
+<td>یک متغیر بله/خیر برای وضعیت ضبط صدای تب</td>
+<td>بازیابی وضعیت درست دکمه</td>
+<td>موقت</td>
+</tr>
+</tbody>
+</table>
+<p>ناشر به هیچ‌کدام از این‌ها دسترسی ندارد. با حذف افزونه، همهٔ آن‌ها پاک می‌شوند.</p>
+<hr />
+<h2>۳) آنچه دستگاه شما را ترک می‌کند، و دقیقاً چه زمانی</h2>
+<h3>۳-۱) ترجمهٔ متن</h3>
+<p>وقتی یک متن انتخابی، یک صفحه یا یک زیرنویس یوتیوب را ترجمه می‌کنید، <strong>متن مربوطه</strong> مستقیماً از
+مرورگر شما به موتوری که در تنظیمات انتخاب کرده‌اید ارسال می‌شود:</p>
+<table>
+<thead>
+<tr>
+<th>موتور</th>
+<th>نقطهٔ پایانی</th>
+<th>اعتبارنامه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Google (رایگان، پیش‌فرض)</td>
+<td><code>translate.googleapis.com</code></td>
+<td>ندارد</td>
+</tr>
+<tr>
+<td>MyMemory</td>
+<td><code>api.mymemory.translated.net</code></td>
+<td>ندارد</td>
+</tr>
+<tr>
+<td>DeepL</td>
+<td><code>api-free.deepl.com</code> / <code>api.deepl.com</code></td>
+<td>کلید خودتان</td>
+</tr>
+<tr>
+<td>LibreTranslate</td>
+<td>آدرسی که خودتان تعیین می‌کنید (می‌تواند سرور خودتان باشد)</td>
+<td>اختیاری</td>
+</tr>
+<tr>
+<td>OpenAI</td>
+<td><code>api.openai.com</code></td>
+<td>کلید خودتان</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td><code>api.anthropic.com</code></td>
+<td>کلید خودتان</td>
+</tr>
+</tbody>
+</table>
+<p>تا وقتی خودتان ترجمه‌ای را آغاز نکنید، هیچ چیزی ارسال نمی‌شود. افزونه در پس‌زمینه هیچ صفحه‌ای را
+اسکن، آپلود یا فهرست‌بندی نمی‌کند.</p>
+<h3>۳-۲) قابلیت‌های گفتاری (به‌صورت پیش‌فرض خاموش)</h3>
+<ul>
+<li><strong>زیرنویس دوزبانهٔ یوتیوب</strong> فقط متنی را می‌خواند که خودِ یوتیوب در صفحه نمایش داده است. هیچ
+  صدایی ضبط نمی‌شود.</li>
+<li><strong>ترجمهٔ صدای تب (آزمایشی)</strong> فقط بعد از کلیک شما شروع می‌شود. صدا در قطعات کوتاه (حدود ۶ ثانیه)
+  ضبط و با <strong>کلید خودتان</strong> به <code>api.openai.com</code> فرستاده می‌شود. قطعات فقط در حافظه نگه‌داری و
+  بلافاصله پس از درخواست دور ریخته می‌شوند؛ چیزی روی دیسک نوشته نمی‌شود.</li>
+<li><strong>ترجمهٔ زندهٔ میکروفون</strong> فقط پس از فشردن «شروع» و اجازهٔ دسترسی به میکروفون آغاز می‌شود. در
+  حالت Whisper صدا با کلید خودتان به OpenAI می‌رود. در حالت رایگان «موتور مرورگر»، از Web Speech
+  API کروم استفاده می‌شود و <strong>کروم آن صدا را به سرویس تشخیص گفتار گوگل می‌فرستد</strong> — این رفتار خودِ
+  مرورگر است، نه LingoFlow.</li>
+<li><strong>خواندن با صدا</strong> از <code>chrome.tts</code> یعنی صداهای نصب‌شده در مرورگر یا سیستم‌عامل استفاده می‌کند.</li>
+</ul>
+<h3>۳-۳) تصویرها و ناحیهٔ صفحه (OCR)</h3>
+<ul>
+<li><strong>راست‌کلیک ← ترجمهٔ متن داخل این تصویر:</strong> افزونه آن تصویر را دانلود و متنش را می‌خواند. در حالت
+  <strong>آفلاین</strong> تصویر هرگز از کامپیوتر شما خارج نمی‌شود. در حالت <strong>ابری</strong> تصویر با <strong>کلید خودتان</strong> به
+  <code>api.openai.com</code> فرستاده می‌شود.</li>
+<li><strong>انتخاب ناحیه (Alt+Shift+O):</strong> فقط <strong>در لحظه‌ای که دکمهٔ ماوس را رها می‌کنید</strong> از بخش قابل‌مشاهدهٔ
+  همان تبی که در آن هستید یک عکس گرفته و بلافاصله به مستطیلی که کشیده‌اید بریده می‌شود. فقط همان
+  بخش بریده‌شده استفاده می‌شود و عکس کامل دور ریخته می‌شود.</li>
+<li>نه عکس صفحه، نه بخش بریده‌شده و نه تصویر، روی دیسک نوشته یا پس از درخواست نگه‌داری نمی‌شوند.
+  فقط <em>متن</em> شناسایی‌شده و ترجمه‌اش ممکن است وارد حافظهٔ نهان محلی شود.</li>
+<li>افزونه هرگز به ابتکار خودش از صفحه عکس نمی‌گیرد — عکس‌برداری فقط در پاسخ مستقیم به کلیک، منو یا
+  کلید میان‌بر شما انجام می‌شود.</li>
+</ul>
+<h3>۳-۴) آنچه هرگز جمع‌آوری نمی‌شود</h3>
+<p>تاریخچهٔ مرور، آدرس صفحات، محتوای فرم‌ها، کلیدهای فشرده‌شده، کوکی‌ها، اثر انگشت دستگاه، موقعیت
+مکانی، شناسه‌های کاربری و هیچ نوع تله‌متری. هیچ داده‌ای فروخته، اجاره یا برای تبلیغات به اشتراک
+گذاشته نمی‌شود و ناشر با هیچ داده‌ای مدلی آموزش نمی‌دهد.</p>
+<hr />
+<h2>۴) مجوزها و دلیل هرکدام</h2>
+<table>
+<thead>
+<tr>
+<th>مجوز</th>
+<th>دلیل</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>storage</code></td>
+<td>ذخیرهٔ محلی تنظیمات، کلیدها و حافظهٔ نهان</td>
+</tr>
+<tr>
+<td><code>contextMenus</code></td>
+<td>افزودن گزینه‌های ترجمه به منوی راست‌کلیک</td>
+</tr>
+<tr>
+<td><code>activeTab</code>, <code>scripting</code></td>
+<td>تزریق اسکریپت ترجمه فقط به تبی که در آن هستید</td>
+</tr>
+<tr>
+<td><code>host_permissions</code> (<code>&lt;all_urls&gt;</code>)</td>
+<td>خواندن و جایگزینی متن صفحه‌ای که <strong>خودتان</strong> درخواست ترجمه‌اش را داده‌اید، دانلود تصویری که روی آن راست‌کلیک کرده‌اید، عکس‌برداری از تب فعال هنگام انتخاب ناحیه (کروم برای عکس‌برداری همین مجوز را لازم دارد) و تماس با موتور انتخابی. برای رصد مرور استفاده نمی‌شود.</td>
+</tr>
+<tr>
+<td><code>tts</code></td>
+<td>خواندن ترجمه با صدا هنگام کلیک روی آیکن بلندگو</td>
+</tr>
+<tr>
+<td><code>sidePanel</code></td>
+<td>نمایش پنل ترجمهٔ زندهٔ گفتار</td>
+</tr>
+<tr>
+<td><code>tabCapture</code>, <code>offscreen</code></td>
+<td>ضبط صدای تب برای تبدیل گفتار به متن — فقط با کلیک صریح و فقط تا زمان فعال بودن</td>
+</tr>
+</tbody>
+</table>
+<p>هیچ مجوزی درخواست نشده که قابلیت متناظرش در این سند توضیح داده نشده باشد.</p>
+<hr />
+<h2>۵) انطباق با قانون Limited Use فروشگاه کروم</h2>
+<p>استفادهٔ LingoFlow از اطلاعات، با سیاست دادهٔ کاربر Chrome Web Store و الزامات <strong>Limited Use</strong>
+منطبق است: داده فقط برای همان قابلیتی که کاربر فراخوانی کرده به‌کار می‌رود؛ به ناشر یا هیچ طرف
+دیگری جز سرویس ترجمهٔ منتخب کاربر منتقل نمی‌شود؛ برای تبلیغات یا اعتبارسنجی استفاده نمی‌شود؛ و
+هیچ انسانی آن را نمی‌خواند، چون اصلاً به ناشر نمی‌رسد.</p>
+<hr />
+<h2>۶) مبنای قانونی و حقوق شما (GDPR)</h2>
+<p>چون هیچ داده‌ای به ناشر نمی‌رسد، ناشر <strong>کنترل‌کننده یا پردازشگر</strong> محتوای شما نیست. وقتی کلید API
+خودتان را وارد و متنی را ترجمه می‌کنید، شما کنترل‌کنندهٔ آن پردازش هستید و سرویس منتخب شما،
+پردازشگر شما بر اساس شرایط خودش است.</p>
+<p>دربارهٔ داده‌های محلی روی دستگاهتان، هر زمان می‌توانید: به آن‌ها دسترسی بگیرید یا خروجی بگیرید،
+اصلاحشان کنید، پاکشان کنید («پاک‌کردن حافظهٔ نهان»، «بازگرداندن تنظیمات»، یا حذف افزونه)، یا
+پردازش را محدود کنید (خاموش‌کردن حالت انتخاب و زیرنویس یوتیوب).</p>
+<p><strong>انتقال بین‌المللی داده:</strong> سرویس‌های ترجمه و گفتاری که ممکن است انتخاب کنید سرورهایی خارج از
+منطقهٔ اقتصادی اروپا (مثلاً در آمریکا) دارند. اگر این موضوع برایتان اهمیت دارد، از سرور
+<strong>LibreTranslate</strong> خودتان استفاده کنید تا متن از زیرساخت تحت کنترل شما خارج نشود.</p>
+<hr />
+<h2>۷) کودکان</h2>
+<p>LingoFlow ابزاری عمومی است و مخاطبش کودکان زیر ۱۶ سال نیستند. ناشر آگاهانه از هیچ‌کس، از جمله
+کودکان، داده‌ای جمع نمی‌کند.</p>
+<hr />
+<h2>۸) امنیت</h2>
+<p>سروری وجود ندارد که نفوذپذیر باشد. کلیدهای API در پروفایل مرورگر شما می‌مانند و فقط روی HTTPS و
+فقط به همان سرویس صادرکننده ارسال می‌شوند. تمام تماس‌های شبکه از Service Worker افزونه انجام
+می‌شود، بنابراین کلیدها هرگز در معرض صفحهٔ وبی که باز کرده‌اید قرار نمی‌گیرند.</p>
+<hr />
+<h2>۹) سرویس‌های شخص ثالث</h2>
+<p>سرویس‌های Google، MyMemory (شرکت Translated s.r.l.)، DeepL SE، OpenAI، Anthropic و — در صورت
+پیکربندی — سرور LibreTranslate، متن یا صدای ارسالی را بر اساس سیاست حریم خصوصی خودشان پردازش
+می‌کنند. لطفاً سیاست همان سرویسی را که فعال می‌کنید مطالعه کنید. ناشر هیچ وابستگی و کنترلی بر
+آن‌ها ندارد.</p>
+<hr />
+<h2>۱۰) تغییرات این سند</h2>
+<p>تغییرات مهم همراه با نسخهٔ جدید افزونه منتشر و تاریخ «آخرین به‌روزرسانی» اصلاح می‌شود.</p>
+<h2>۱۱) تماس</h2>
+<p>مهدی اقتداری — greeneye2096@gmail.com</p></section>
+</main>
+<footer>© 2026 Mehdi Eghtedari — greeneye2096@gmail.com</footer>
+<script>
+function setLang(l){
+  document.getElementById('en').classList.toggle('on', l==='en');
+  document.getElementById('fa').classList.toggle('on', l==='fa');
+  document.getElementById('b-en').setAttribute('aria-pressed', l==='en');
+  document.getElementById('b-fa').setAttribute('aria-pressed', l==='fa');
+  document.getElementById('root').lang = l;
+  document.getElementById('root').dir = l==='fa' ? 'rtl' : 'ltr';
+  try{ location.hash = l; }catch(e){}
+}
+if (location.hash.replace('#','')==='fa') setLang('fa');
+else if ((navigator.language||'').startsWith('fa')) setLang('fa');
+</script>
+</body></html>
