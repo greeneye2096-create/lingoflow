@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AvaNew extension for Microsoft Edge: Privacy notice</title>
+<style>body{max-width:48rem;margin:3rem auto;padding:0 1.2rem;font:1rem/1.6 system-ui;color:#17233a;background:#fff}h1,h2{line-height:1.2}li{margin:.5rem 0}a{color:#174c95}</style>
+<nav aria-label="Languages"><a href="#en">English</a> · <a href="#fa" lang="fa">فارسی</a></nav><main id="en">
+<h1>AvaNew extension for Microsoft Edge: Privacy notice</h1>
+<p>Publisher: Mehdi Eghtedari · Contact: info@egtarya.com · Prepared 14 December 2026 for Microsoft Edge extension 1.6.26.</p>
+<p>This notice covers the AvaNew extension for Microsoft Edge (formerly LingoFlow), not the separate mobile app or website widget. The extension has no publisher-operated processing server, account, analytics, tracking, or in-extension advertisements. It uses translation and speech providers over the network when you use an online feature.</p>
+<h2>Stored on your computer</h2>
+<ul>
+<li>Browser-local settings include the language, selected engines and the provider keys you enter. Keys stay in the extension&#x27;s local browser profile and are not provided to page content scripts. This is browser storage, not a password manager.</li>
+<li>The extension may keep prior translations in a local cache. Translations you choose to save are stored separately and may include source text, translation and the source page URL. Remove individual saved items or clear saved history from the Saved tab. Use Options to clear the translation cache or reset your settings, including keys. Uninstalling removes the extension&#x27;s local storage; exported files are not removed.</li>
+<li>Gemini Live recordings are optional. If enabled before starting, translated audio and available caption text are buffered in memory and a WAV audio file and/or VTT subtitle file may be saved by Microsoft Edge when the session stops. File downloads can remain after uninstallation. AvaNew does not upload those recording files.</li>
+</ul>
+<h2>What gets sent, and when</h2>
+<ul>
+<li><strong>Text and captions:</strong> Web text you select or ask AvaNew to translate goes to the active engine (Google&#x27;s text-translation endpoint, MyMemory, DeepL, OpenAI, Anthropic, or your configured LibreTranslate server). If you enable automatic subtitles or selection translation, matching caption or selection text is sent as the feature runs. Automatic provider fallback, if enabled, may send the same text to Google or MyMemory. MyMemory with automatic detection sends text to Google first to identify the language. Building a new interface language pack sends AvaNew&#x27;s interface text to the configured translation engine. Disable automatic captions, selection mode and provider fallback to limit automatic transfer.</li>
+<li><strong>Video sound and microphone:</strong> When you start video dubbing, audio from the chosen tab streams to Google Gemini Live or goes in chunks to OpenAI speech recognition, depending on the dubbing engine. The chunked mode can send transcribed text to your text provider and synthesized narration to OpenAI if you have configured that feature. Starting Live microphone mode and granting access can send microphone audio to the browser’s speech-recognition service or OpenAI, depending on the engine you choose. Read-aloud uses available browser/OS voices (some may be remote) or OpenAI where configured/available under the feature&#x27;s fallback rules.</li>
+<li><strong>OCR (images and screen regions):</strong> The extension reads the image or visible region you select. Cloud OCR sends the image/crop to OpenAI; optional offline Tesseract OCR processes it locally, but translating the recognized text still uses the selected translation provider. The optional offline OCR components are not part of this package.</li>
+<li><strong>Provider credentials:</strong> Your key is used to authenticate requests to the provider that issues it, or to the LibreTranslate endpoint you configure. LibreTranslate accepts HTTPS or HTTP on local loopback only; automatic redirects for that provider are blocked. Only configure endpoints you trust.</li>
+</ul>
+<p>External providers process requests under their own privacy and service terms. Provider region, retention, technical limitations and charges vary; read their terms and avoid sending sensitive content unless you have an appropriate basis. The publisher does not sell personal data or disclose it for advertising.</p>
+<h2>Browser permissions</h2>
+<ul>
+<li><strong>Storage:</strong> Settings, provider credentials, cache and Saved items.</li>
+<li><strong>Context menus, activeTab and scripting:</strong> Actions invoked from the extension or context menu, such as translating the selected text and page.</li>
+<li><strong>Website access:</strong> Content scripts render translation/caption controls on web pages. Broad website access currently enables general website translation and custom provider endpoints. The extension does not send an unrelated browsing log to the publisher. A source URL can be stored locally when you save a translation.</li>
+<li><strong>TTS, side panel, tabCapture and offscreen:</strong> Read-aloud, speech tools, explicitly started dubbing/audio capture, and local OCR processing.</li>
+</ul>
+<p>Questions or removal requests: info@egtarya.com. </p>
+</main>
+
+<section lang="fa" dir="rtl" id="fa" aria-label="فارسی">
+<h1>حریم خصوصی افزونهٔ Microsoft Edge AvaNew</h1>
+<p>ناشر: مهدی اقتداری · تهیه‌شده در ۱۴ دسامبر ۲۰۲۶ برای نسخهٔ ۱٫۶٫۲۶ افزونهٔ Microsoft Edge.</p>
+<p>این متن دربارهٔ افزونهٔ Microsoft Edge AvaNew (نام قبلی LingoFlow) است، نه اپ موبایل یا ابزارک سایت. افزونه سرور پردازش متعلق به ناشر، حساب کاربری، تحلیل رفتار یا تبلیغات داخل افزونه ندارد.</p>
+<h2>ذخیرهٔ محلی</h2>
+<p>تنظیمات، کلیدهای واردشده، حافظهٔ موقت ترجمه و موارد ذخیره‌شده در پروفایل Edge می‌مانند. کلیدها به اسکریپت‌های صفحه داده نمی‌شوند. ترجمه‌ای که ذخیره می‌کنید می‌تواند متن اصلی، ترجمه و آدرس صفحهٔ منبع داشته باشد. موارد ذخیره‌شده را در بخش ذخیره‌ها و حافظهٔ موقت ترجمه و تنظیمات را در Options پاک کنید.</p>
+<p>اگر ضبط را پیش از شروع Gemini Live فعال کنید، صدای ترجمه و زیرنویس موجود موقتاً در حافظه نگه داشته می‌شوند و با توقف ضبط، مرورگر ممکن است فایل WAV صدا و/یا VTT زیرنویس را ذخیره کند. این فایل‌ها با حذف افزونه پاک نمی‌شوند و افزونه آن‌ها را آپلود نمی‌کند.</p>
+<h2>پردازش آنلاین</h2>
+<p>متن، زیرنویس یا محتوای انتخابی برای ترجمه به موتور فعال (Google، MyMemory، DeepL، OpenAI، Anthropic یا LibreTranslate) می‌رسد. گزینهٔ جایگزین خودکار در صورت خطا می‌تواند متن را به Google یا MyMemory بفرستد؛ تشخیص خودکار زبان در MyMemory ابتدا متن را به Google می‌فرستد. با فعال کردن ترجمهٔ خودکار متن انتخابی یا زیرنویس، ارسال در زمان کار آن قابلیت انجام می‌شود.</p>
+<p>دوبله فقط بعد از شروع توسط شما، صدای تب را بسته به روش انتخابی به Google Gemini Live یا OpenAI می‌فرستد. متن پیاده‌شده در حالت دوبلهٔ قطعه‌ای ممکن است به موتور ترجمه ارسال شود. حالت میکروفون پس از دادن مجوز، صدا را بسته به روش به سرویس تشخیص گفتار مرورگر یا OpenAI می‌فرستد. خواندن متن می‌تواند از صدای سیستم (بعضی آنلاین) یا OpenAI استفاده کند.</p>
+<p>در OCR ابری تصویر یا برش صفحه به OpenAI ارسال می‌شود. در OCR آفلاین (پس از نصب جداگانهٔ اجزا) تشخیص متن محلی است، اما ترجمهٔ متن شناسایی‌شده هنوز از موتور ترجمه استفاده می‌کند.</p>
+<p>کلید به سرویس مربوط یا نشانی LibreTranslate که خودتان وارد می‌کنید فرستاده می‌شود. LibreTranslate فقط HTTPS و HTTP روی loopback محلی را می‌پذیرد. سرویس‌ها شرایط و سیاست حریم خصوصی خود را دارند؛ از فرستادن محتوای حساس بدون مجوز مناسب خودداری کنید.</p>
+<p>دسترسی به صفحه‌ها برای نمایش ترجمه و زیرنویس، منوی راست‌کلیک و ترجمهٔ صفحات و اتصال به نشانی موتور انتخابی است. دسترسی صوتی برای خواندن متن و دوبله‌ای است که شما شروع می‌کنید. ناشر دادهٔ شخصی را نمی‌فروشد یا برای تبلیغات جزو پردازش افزونه نمی‌فرستد.</p>
+</section>
+</html>
